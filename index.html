@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TrungGianVN - nền tảng giao dịch trung gian demo" />
+    <title>TrungGianVN</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#"><span class="brand-mark">TG</span> TrungGian<span>VN</span></a>
+      <nav>
+        <a href="#how">Cách hoạt động</a>
+        <a href="#fees">Bảng phí</a>
+        <a href="#faq">Hỏi đáp</a>
+      </nav>
+      <button class="nav-login" data-scroll="#create">Tạo giao dịch</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">GIAO DỊCH AN TOÀN - XÁC MINH RÕ RÀNG</span>
+          <h1>Mua bán trực tuyến,<br /><em>yên tâm hơn.</em></h1>
+          <p>TrungGianVN giữ thanh toán demo trong suốt quy trình, giúp người mua nhận hàng trước khi người bán nhận tiền.</p>
+          <div class="hero-actions">
+            <button class="primary" data-scroll="#create">Tạo giao dịch mới <b>→</b></button>
+            <button class="secondary" data-scroll="#how">Xem quy trình</button>
+          </div>
+          <div class="trust">
+            <div><strong>8</strong><span>Bước xác minh</span></div>
+            <div><strong>100%</strong><span>Toàn bộ demo</span></div>
+            <div><strong>24/7</strong><span>Luồng hỗ trợ</span></div>
+          </div>
+        </div>
+        <div class="transaction-card">
+          <div class="card-top">
+            <span>Giao dịch mới</span>
+            <span class="status">Đang bảo vệ</span>
+          </div>
+          <div class="amount"><small>Số tiền giao dịch</small><strong>2.500.000 <sup>đ</sup></strong></div>
+          <div class="parties">
+            <div class="party"><span class="avatar buyer">NM</span><div><small>Người mua</small><b>Nguyễn Minh</b></div></div>
+            <div class="link">↔</div>
+            <div class="party"><span class="avatar seller">TB</span><div><small>Người bán</small><b>Trần Bình</b></div></div>
+          </div>
+          <div class="progress"><span></span></div>
+          <div class="steps">
+            <i class="done">✓</i><i class="done">✓</i><i>3</i><i>4</i><i>5</i>
+          </div>
+          <div class="card-foot"><span>Đơn hàng: #TG-2026-4816</span><b>Đang kiểm tra</b></div>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <div class="section-heading"><span>QUY TRÌNH ĐƠN GIẢN</span><h2>An toàn chỉ trong 5 bước</h2></div>
+        <div class="step-grid">
+          <article><b>01</b><div class="icon">+</div><h3>Tạo giao dịch</h3><p>Mô tả sản phẩm và nhập số tiền cần trung gian.</p></article>
+          <article><b>02</b><div class="icon">↗</div><h3>Mời đối tác</h3><p>Gửi lời mời đến người mua hoặc người bán.</p></article>
+          <article><b>03</b><div class="icon">◈</div><h3>Xác nhận thanh toán</h3><p>Thanh toán demo được ghi nhận trong luồng.</p></article>
+          <article><b>04</b><div class="icon">□</div><h3>Giao hàng & kiểm tra</h3><p>Người mua kiểm tra sản phẩm khi nhận hàng.</p></article>
+          <article><b>05</b><div class="icon">✓</div><h3>Hoàn tất</h3><p>Xác nhận và giải ngân tiền cho người bán demo.</p></article>
+        </div>
+      </section>
+
+      <section class="create" id="create">
+        <div>
+          <span class="eyebrow">BẮT ĐẦU NGAY</span>
+          <h2>Tạo giao dịch mẫu</h2>
+          <p>Điền thông tin để xem luồng trung gian mô phỏng.</p>
+        </div>
+        <form id="trade-form">
+          <label>Tên sản phẩm / dịch vụ<input name="title" placeholder="Ví dụ: Laptop Dell XPS" required /></label>
+          <label>Số tiền (VNĐ)<input name="amount" type="number" min="1000" placeholder="2500000" required /></label>
+          <label>Email người bán<input name="email" type="email" placeholder="nguoiban@example.com" required /></label>
+          <button class="primary" type="submit">Tạo đơn demo <b>→</b></button>
+        </form>
+      </section>
+
+      <section class="fees" id="fees">
+        <div class="section-heading"><span>MINH BẠCH</span><h2>Bảng phí</h2></div>
+        <div class="fee-box">
+          <div><span>Giao dịch dưới 5 triệu</span><strong>1%</strong></div>
+          <div><span>Giao dịch từ 5 - 20 triệu</span><strong>0.8%</strong></div>
+          <div><span>Giao dịch trên 20 triệu</span><strong>Liên hệ</strong></div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="section-heading"><span>HỎI ĐÁP</span><h2>Câu hỏi thường gặp</h2></div>
+        <details><summary>Đây có phải trang thanh toán thật không?</summary><p>Không. Website này chỉ mô phỏng quy trình và không xử lý tiền thật.</p></details>
+        <details><summary>Thời gian giao dịch mất bao lâu?</summary><p>Tùy thời gian kiểm tra sản phẩm; demo có thể hoàn tất ngay trong luồng mẫu.</p></details>
+        <details><summary>Tôi có thể tạo bao nhiêu giao dịch?</summary><p>Trong bản demo không giới hạn số giao dịch tạo trên giao diện.</p></details>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+    <footer><a class="brand" href="#"><span class="brand-mark">TG</span> TrungGian<span>VN</span></a><p>Website demo - Không xử lý thanh toán thật</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
